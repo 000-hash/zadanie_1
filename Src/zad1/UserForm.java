@@ -1,3 +1,5 @@
+package zad1;
+
 public record UserForm(String email, String password, int age) {
     public UserForm {
 
